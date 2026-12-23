@@ -4,7 +4,10 @@
 
 ## Gadget Overview
 
-GIAN IS THE BEST.
+Tomorrow Lens is a futuristic decision-exploration gadget
+inspired by Doraemon's 4D Pocket. It allows people to
+explore possible futures before making important decisions.
+
 ## Problem
 
 People often make important decisions without understanding
@@ -43,4 +46,3 @@ and uncertainty rather than claim to predict the future.
 
 Users can adjust parameters and compare alternative paths
 without changing their original scenario.
-
