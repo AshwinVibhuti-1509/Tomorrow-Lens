@@ -35,3 +35,14 @@ Ashwin R Vibhuti
 ## Development Status
 
 Mission 01 - Initial gadget blueprint.
+
+## Gadget Upgrade: Ripple Effect Engine
+
+Explore how one decision can produce interconnected
+short-term and long-term consequences.
+
+Every simulated outcome will disclose its assumptions
+and uncertainty rather than claim to predict the future.
+
+Users can adjust parameters and compare alternative paths
+without changing their original scenario.
